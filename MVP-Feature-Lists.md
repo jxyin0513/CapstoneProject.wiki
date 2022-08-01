@@ -7,4 +7,5 @@
 - A signed up user can log in or log out with their account.
 - For all the features, you have to sign in before you can use it.
 
+## Hosting on Heroku
 
