@@ -3,7 +3,7 @@ Welcome to the CapstoneProject wiki!
 This is clone of ToDoList.
 
 
-## Feature List
+## [Feature Lists](https://github.com/jxyin0513/CapstoneProject/wiki/MVP-Feature-Lists)
 MVP Feature Lists
 
 ## [DataBase Schema](https://github.com/jxyin0513/CapstoneProject/wiki/DataBase-Schema)
