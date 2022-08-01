@@ -1,3 +1,14 @@
 Welcome to the CapstoneProject wiki!
 
 This is clone of ToDoList.
+
+
+## Feature List
+MVP Feature Lists
+
+## [DataBase Schema](https://github.com/jxyin0513/CapstoneProject/wiki/DataBase-Schema)
+
+Postgres Database Schema
+
+## User Stories
+User stories for each MVP feature
