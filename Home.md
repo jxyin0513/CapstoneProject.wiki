@@ -10,5 +10,6 @@ MVP Feature Lists
 
 Postgres Database Schema
 
-## User Stories
+## [User Stories](https://github.com/jxyin0513/CapstoneProject/wiki/User-Stories)
 User stories for each MVP feature
+
