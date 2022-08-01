@@ -11,7 +11,7 @@
 
 ## Task Lists
 
-- In list page, user can see their list of tasks.
+- In list page, user can see the list of tasks.
 - A user can create tasks list along with deadline, status, assignee.
 - A user can edit/delete their tasks.
 
