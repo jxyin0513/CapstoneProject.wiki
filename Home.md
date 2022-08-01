@@ -13,3 +13,5 @@ Postgres Database Schema
 ## [User Stories](https://github.com/jxyin0513/CapstoneProject/wiki/User-Stories)
 User stories for each MVP feature
 
+## [WireFrame](https://github.com/jxyin0513/CapstoneProject/wiki/Wireframes)
+Wireframe for each page
