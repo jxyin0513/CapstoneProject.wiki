@@ -11,9 +11,9 @@
 
 ## Task Lists
 
-- In list page, user can see the list of tasks.
-- A user can create tasks list along with deadline, status, assignee.
-- A user can edit/delete their tasks.
+- In project page, user can see the list of tasks.
+- A user can create project list along with each task of the project.
+- A user can edit/delete the specific of project.
 
 ## Work Form
 
