@@ -11,15 +11,16 @@
 
 ## Todo Lists
 
-- In project page ```/project/:projectId```, a signed in user can see the todo lists of the each project they are assigned to.
-- A user can create their own todo list for the project.
+- In project page ```/project/:projectId```, a signed in user can see the todo lists of the each project.
+- A user can create their own todo list for the project, and also they can start a new project with todo lists.
 - A user can edit/delete the specific todo list of project.
 
 ## Done Lists
 
 - In project page, user can see the done lists of the projects.
 - A user can create their own done list from todo list which is complete.
-- A user can delete the specific list of project, or edit it if need more work on that task.
+- A user can edit each task in done list, if they want to add more work on the task.
+- A user can delete the specific list of project. or edit it if need more work on that task.
 
 ## Production ReadMe
 
