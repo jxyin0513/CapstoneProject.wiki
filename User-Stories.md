@@ -15,7 +15,7 @@ As a signed in user, and member of the project
 ## Tasks
 
 As a signed in user, and member of the project
-- I can view project's lists and tasks in each of the list section.
+- I can view project's lists and tasks in each of the list section in the project page.
 - I can create task, and it will go under the todo list section.
 - I can edit the tasks, and tasks will be sorted according to the status/progress.
 - I can delete tasks in the lists if it's no longer needed.
