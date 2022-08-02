@@ -17,13 +17,14 @@ As a signed in user
 ## Todo Lists
 
 As a signed in user, and member of the project
-- I can view projects and its lists.
-- I can create my own todo lists for the project.
-- I can edit/delete todo lists and its attributes that I created
+- I can view project's todo lists.
+- I can create my own tasks in todo lists for the project, also I can start new project with todo lists.
+- I can edit/delete tasks in todo lists.
 
 ## Done lists
 
 As a signed in user, and member of the project
-- I can view projects and its done lists.
-- I can create done lists from todo lists.
-- I can delete done lists if it's no longer needed.
+- I can view project's done lists.
+- Once the task in todo lists are complete, it will moved into done lists, but also, I can manually create tasks that are done in done lists.
+- I can edit the done lists, and if I add more work on the task, it will be edited, and moved to todo list
+- I can delete tasks in done lists if it's no longer needed.
