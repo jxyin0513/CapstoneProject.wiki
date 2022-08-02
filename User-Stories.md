@@ -5,7 +5,7 @@
 - A new user can sign up to create new account, and start making their own project.
 - An existing user can sign in, and start working on their project.
 
-## Project
+## Projects
 
 As a signed in user, and member of the project
 - I can view list of projects that I'm assigned to.
