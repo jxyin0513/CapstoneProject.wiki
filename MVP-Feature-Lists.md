@@ -9,22 +9,17 @@
 
 ## Hosting on Heroku
 
-## Project
-- A signed in user can create their own project.
-- If a user goes to project page ```/project/:projectId```, they can see their project with lists.
-- If user wants to modify their projects, they can edit/delete.
-
 ## Todo Lists
 
-- In project page, user can see the todo lists and its corresponding status, due date, and assignee.
+- In project page ```/project/:projectId```, a signed in user can see the todo lists of the each project they are assigned to.
 - A user can create their own todo list for the project.
 - A user can edit/delete the specific todo list of project.
 
 ## Done Lists
 
-- In project page, user can see the done lists and its corresponding status, due date, and assignee.
-- A user can create their own done list from todo list once it's done.
-- A user can delete the specific done list of project.
+- In project page, user can see the done lists of the projects.
+- A user can create their own done list from todo list which is complete.
+- A user can delete the specific list of project, or edit it if need more work on that task.
 
 ## Production ReadMe
 
