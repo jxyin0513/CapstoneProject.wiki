@@ -9,24 +9,22 @@
 
 ## Hosting on Heroku
 
-## Task Lists
+## Project
+- A signed in user can create their own project.
+- If a user goes to project page ```/project/:projectId```, they can see their project with lists.
+- If user wants to modify their projects, they can edit/delete.
 
-- In project page, user can see the list of tasks.
-- A user can create project list along with each task of the project.
-- A user can edit/delete the specific of project.
+## Todo Lists
 
-## Work Form
+- In project page, user can see the todo lists and its corresponding status, due date, and assignee.
+- A user can create their own todo list for the project.
+- A user can edit/delete the specific todo list of project.
 
-- In a task list page, if user clicks specific task, it will pull up the specific task form. 
-- A user can submit a new task, so new task will shown in the task list page.
-- A user can edit/delete their task.
+## Done Lists
 
-## Portfolio
-
-- The each of projects' progress can be shown in portfolio page, along with status, deadline.
-- A new project can be added into portfolio to monitor the progress.
-- If status of each task in project changes, its project status and progress will be updated
-- User can always delete their project from portfolio if not needed
+- In project page, user can see the done lists and its corresponding status, due date, and assignee.
+- A user can create their own done list from todo list once it's done.
+- A user can edit/delete the specific done list of project.
 
 ## Production ReadMe
 
