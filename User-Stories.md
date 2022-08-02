@@ -9,7 +9,7 @@
 
 As a signed in user, and member of the project
 - I can view list of projects that I'm assigned to.
-- I can create my own project with todo list and done list already built-in.
+- I can create my own project with built-in todo list and done list.
 - I can edit/delete project.
 
 ## Tasks
