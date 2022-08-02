@@ -11,13 +11,13 @@
 
 ## Projects
 
-- In project page ```/project/:projectId```, a signed in user can see the projects they are in.
+- In project page ```/project/:projectId```, a signed in user can see the projects that they are assigned.
 - A signed in user can create their own project.
 - A signed in user can edit/delete the project that they are in.
 
 ## Tasks
 
-- In project page ```/project/:projectId```, a signed in user can see the lists of tasks of project.
+- In project page ```/project/:projectId```, a signed in user can see the lists of tasks of the project.
 - A user can create their own task for the project.
 - A user can edit/delete the specific task in the project.
 
