@@ -24,7 +24,7 @@
 
 - In project page, user can see the done lists and its corresponding status, due date, and assignee.
 - A user can create their own done list from todo list once it's done.
-- A user can edit/delete the specific done list of project.
+- A user can delete the specific done list of project.
 
 ## Production ReadMe
 
