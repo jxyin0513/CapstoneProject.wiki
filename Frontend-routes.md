@@ -1,1 +1,3 @@
 # Frontend Routes
+
+* Main page ```/``` 
